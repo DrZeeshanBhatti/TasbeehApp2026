@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_bg_color"
+        android:icon="@drawable/common_full_open_on_phone"
+        android:title="Change Background"
+        app:showAsAction="never" />
+
+    <item android:title="Set Limit">
+        <menu>
+            <group android:id="@+id/limit_group" android:checkableBehavior="single">
+                <item android:id="@+id/limit_33" android:title="33" />
+                <item android:id="@+id/limit_100" android:title="100" />
+                <item android:id="@+id/limit_300" android:title="300" />
+                <item android:id="@+id/limit_500" android:title="500" />
+                <item android:id="@+id/limit_1000" android:title="1000" />
+            </group>
+        </menu>
+    </item>
+
+    <item android:title="Limit Behavior">
+        <menu>
+            <group android:id="@+id/behavior_group" android:checkableBehavior="single">
+                <item android:id="@+id/behavior_restart" android:title="Restart from Zero" />
+                <item android:id="@+id/behavior_stop" android:title="Stop at Limit" android:checked="true" />
+                <item android:id="@+id/behavior_continue" android:title="Continue After Limit" />
+            </group>
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/menu_mute"
+        android:title="Mute Sounds"
+        android:checkable="true"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_hide_buttons"
+        android:title="Hide Limit Buttons"
+        android:checkable="true"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_reset"
+        android:title="Reset Tasbeeh"
+        android:icon="@android:drawable/ic_menu_revert"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_about"
+        android:title="About Us"
+        android:icon="@android:drawable/ic_menu_revert"
+        app:showAsAction="never" />
+
+</menu>
